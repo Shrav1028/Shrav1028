@@ -1,5 +1,5 @@
 #  About Me:
- - I’m currently working on making and evaluating architecture designs using the gem5 simulator<br>- I’m looking to collaborate on computer architecture projects, and/or full-stack projects<br>- I’m currently learning new and developing frameworks, and system design <br>- Ask me about astrophysics / physics related. (I am a nerd when it comes to that)<br>- Fun fact - I spent almost half my life on the ocean 🌊
+ \- I’m currently working on making and evaluating architecture designs using the gem5 simulator<br>- I’m looking to collaborate on computer architecture projects, and/or full-stack projects<br>- I’m currently learning new and developing frameworks, and system design <br>- Ask me about astrophysics / physics related. (I am a nerd when it comes to that)<br>- Fun fact - I spent almost half my life on the ocean 🌊
 
 
 ## Socials:
